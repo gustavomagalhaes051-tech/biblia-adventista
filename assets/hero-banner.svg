@@ -83,8 +83,8 @@
     <path d="M184,217 L196,217 L196,244 L190,238 L184,244 Z" fill="#F5C45E"/>
 
     <!-- Typography -->
-    <rect x="336" y="72" width="246" height="28" rx="14" fill="url(#badgeBg)" stroke="#F5C45E" stroke-opacity="0.35" stroke-width="1"/>
-    <text x="459" y="90" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2" fill="#F5C45E">ANDROID · 100% GRATUITA · OFFLINE</text>
+    <rect x="336" y="69" width="332" height="32" rx="16" fill="url(#badgeBg)" stroke="#F5C45E" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="502" y="89" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2" fill="#F5C45E">ANDROID · 100% GRATUITA · OFFLINE</text>
 
     <text x="336" y="154" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#FFFDF7">Bíblia Adventista</text>
     <text x="338" y="192" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#C9D6E8">Leitura bíblica limpa, sem anúncios, com Hebraico &amp; Grego e conteúdo adventista.</text>
@@ -99,6 +99,6 @@
     <rect x="818" y="224" width="248" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
     <text x="942" y="247" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F7F6F2">Pôr do Sol &amp; Escola Sabatina</text>
 
-    <text x="338" y="294" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#F5C45E">Versão v1.0.0  ·  Atualizações automáticas  ·  Sincronização na nuvem opcional</text>
+    <text x="338" y="294" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#F5C45E">Versão v1.0.1  ·  Atualizações automáticas  ·  Sincronização na nuvem opcional</text>
   </g>
 </svg>

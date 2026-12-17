@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/latest">
-    <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.0-1D3A60?style=for-the-badge&logo=android&logoColor=F5C45E" alt="Versão v1.0.0"/>
+    <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.1-1D3A60?style=for-the-badge&logo=android&logoColor=F5C45E" alt="Versão v1.0.1"/>
   </a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-2E7D32?style=for-the-badge" alt="Android 7.0+"/>
   <img src="https://img.shields.io/badge/100%25_Offline-Sem_An%C3%BAncios-D49B3B?style=for-the-badge" alt="100% Offline e Sem Anúncios"/>
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/latest/download/Biblia_Adventista_v1.0.0.apk"><strong>⬇️ Baixar APK Oficial (v1.0.0)</strong></a>
+  <a href="https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/latest/download/Biblia_Adventista_v1.0.1.apk"><strong>⬇️ Baixar APK Oficial (v1.0.1)</strong></a>
   &nbsp;·&nbsp;
   <a href="https://gustavomagalhaes051-tech.github.io/biblia-adventista/"><strong>🌐 Site Oficial de Download</strong></a>
   &nbsp;·&nbsp;
@@ -56,27 +56,29 @@
 <p align="center">
   <table>
     <tr>
-      <td align="center" width="25%">
-        <img src="assets/screen-1-biblia.png" alt="Leitura da Bíblia e Texto Original" width="200"/><br/>
-        <sub><strong>Leitura &amp; Interlinear</strong><br/>Marcações globais e Grego/Hebraico</sub>
+      <td align="center" width="20%">
+        <img src="assets/real-1-biblia.jpg" alt="Leitura da Bíblia NTLH" width="165"/><br/>
+        <sub><strong>Bíblia</strong><br/>Leitura limpa e marcações</sub>
       </td>
-      <td align="center" width="25%">
-        <img src="assets/screen-2-inicio.png" alt="Tela Início, Escola Sabatina e Pôr do Sol" width="200"/><br/>
-        <sub><strong>Início &amp; Sábado</strong><br/>Versículo do Dia, Escola Sabatina e Pôr do Sol</sub>
+      <td align="center" width="20%">
+        <img src="assets/real-2-inicio.jpg" alt="Tela Início e Versículo do Dia" width="165"/><br/>
+        <sub><strong>Início</strong><br/>Versículo do Dia e continuação</sub>
       </td>
-      <td align="center" width="25%">
-        <img src="assets/screen-3-estudos.png" alt="Descubra, Profecias e Material Adventista" width="200"/><br/>
-        <sub><strong>Profecias &amp; Descubra</strong><br/>2.300 tardes e manhãs, 28 Crenças e busca</sub>
+      <td align="center" width="20%">
+        <img src="assets/real-3-planos.jpg" alt="Planos de Leitura e Progresso" width="165"/><br/>
+        <sub><strong>Planos</strong><br/>Um capítulo por dia e Cronológico</sub>
       </td>
-      <td align="center" width="25%">
-        <img src="assets/screen-4-perfil.png" alt="Perfil, Progresso por Testamento e Conquistas" width="200"/><br/>
-        <sub><strong>Você &amp; Conquistas</strong><br/>Antigo/Novo Testamento e 23 medalhas</sub>
+      <td align="center" width="20%">
+        <img src="assets/real-4-descubra.jpg" alt="Descubra, Profecias e Material Adventista" width="165"/><br/>
+        <sub><strong>Descubra</strong><br/>Profecias e 28 Crenças</sub>
+      </td>
+      <td align="center" width="20%">
+        <img src="assets/real-5-perfil.jpg" alt="Perfil, Ofensiva e Progresso AT/NT" width="165"/><br/>
+        <sub><strong>Você</strong><br/>Ofensiva e Progresso AT/NT</sub>
       </td>
     </tr>
   </table>
 </p>
-
-> *As imagens acima ilustram as telas principais do aplicativo.*
 
 ---
 
@@ -105,25 +107,25 @@
 ## 📲 Como Instalar no Android
 
 1. Baixe o arquivo oficial clicando no link abaixo (ou envie no WhatsApp para seus amigos):
-   👉 **[Baixar Biblia_Adventista_v1.0.0.apk](https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/latest/download/Biblia_Adventista_v1.0.0.apk)**
+   👉 **[Baixar Biblia_Adventista_v1.0.1.apk](https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/latest/download/Biblia_Adventista_v1.0.1.apk)**
 2. Ao terminar o download, toque no arquivo `.apk`.
 3. Se o Android pedir permissão para instalar aplicativos do navegador/WhatsApp, toque em **Configurações** e ative **Permitir desta fonte**.
 4. Toque em **Instalar** e pronto!
 
 ### 🔄 Atualizações Sem Perder Dados
-- O aplicativo verifica atualizações automaticamente (ou manualmente em **Você › Sobre o aplicativo › Verificar atualizações**).
+- O aplicativo verifica atualizações automaticamente (ou manualmente em **Configurações (⚙) › Mais › Verificar atualizações** ou **Você › Estudo › Sobre o aplicativo**).
 - Quando sair uma nova versão, basta baixar e instalar por cima: **todas as suas marcações, anotações, ofensiva e capítulos lidos são preservados.**
 
 ---
 
-## 🔒 Verificação de Integridade (`v1.0.0`)
+## 🔒 Verificação de Integridade (`v1.0.1`)
 
 | Item | Valor |
 |---|---|
-| **Versão** | `1.0.0` (`versionCode 7099151`) |
-| **Arquivo** | `Biblia_Adventista_v1.0.0.apk` |
-| **Tamanho** | `29.768.374` bytes (~28,4 MB) |
-| **SHA-256** | `C6B15410F4DDEF66BB7A92FBD03ED392897C49147DAE85D009261EFE087E61D4` |
+| **Versão** | `1.0.1` (`versionCode 7099152`) |
+| **Arquivo** | `Biblia_Adventista_v1.0.1.apk` |
+| **Tamanho** | `29.773.218` bytes (~28,4 MB) |
+| **SHA-256** | `3887F4A8822FC9FF37D4E94E0C77C2D5C0AF3474DE40AF66DAE0070AE299F456` |
 
 ---
 
