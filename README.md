@@ -1,10 +1,10 @@
-<p align="center">
+﻿<p align="center">
   <img src="assets/hero-banner.svg" alt="Bíblia Adventista — Android Offline" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/latest">
-    <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.2-1D3A60?style=for-the-badge&logo=android&logoColor=F5C45E" alt="Versão v1.0.2"/>
+    <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.3-1D3A60?style=for-the-badge&logo=android&logoColor=F5C45E" alt="Versão v1.0.3"/>
   </a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-2E7D32?style=for-the-badge" alt="Android 7.0+"/>
   <img src="https://img.shields.io/badge/100%25_Offline-Sem_An%C3%BAncios-D49B3B?style=for-the-badge" alt="100% Offline e Sem Anúncios"/>
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/latest/download/Biblia_Adventista_v1.0.2.apk"><strong>⬇️ Baixar APK Oficial (v1.0.2)</strong></a>
+  <a href="https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/latest/download/Biblia_Adventista_v1.0.3.apk"><strong>⬇️ Baixar APK Oficial (v1.0.3)</strong></a>
   &nbsp;·&nbsp;
   <a href="https://gustavomagalhaes051-tech.github.io/biblia-adventista/"><strong>🌐 Site Oficial de Download</strong></a>
   &nbsp;·&nbsp;
@@ -107,7 +107,7 @@
 ## 📲 Como Instalar no Android
 
 1. Baixe o arquivo oficial clicando no link abaixo (ou envie no WhatsApp para seus amigos):
-   👉 **[Baixar Biblia_Adventista_v1.0.2.apk](https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/latest/download/Biblia_Adventista_v1.0.2.apk)**
+   👉 **[Baixar Biblia_Adventista_v1.0.3.apk](https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/latest/download/Biblia_Adventista_v1.0.3.apk)**
 2. Ao terminar o download, toque no arquivo `.apk`.
 3. Se o Android pedir permissão para instalar aplicativos do navegador/WhatsApp, toque em **Configurações** e ative **Permitir desta fonte**.
 4. Toque em **Instalar** e pronto!
@@ -118,14 +118,14 @@
 
 ---
 
-## 🔒 Verificação de Integridade (`v1.0.2`)
+## 🔒 Verificação de Integridade (`v1.0.3`)
 
 | Item | Valor |
 |---|---|
-| **Versão** | `1.0.2` (`versionCode 7099153`) |
-| **Arquivo** | `Biblia_Adventista_v1.0.2.apk` |
-| **Tamanho** | `29.772.946` bytes (~28,4 MB) |
-| **SHA-256** | `AC13266DCB04E7A42F384081DF8B1086A94110A99C5044B82C128671290433E4` |
+| **Versão** | `1.0.3` (`versionCode 7099154`) |
+| **Arquivo** | `Biblia_Adventista_v1.0.3.apk` |
+| **Tamanho** | `29.773.146` bytes (~28,4 MB) |
+| **SHA-256** | `38E2727BAB649CB8F398AA0BF6EC962A5D26322555562EE48E7E43266CFE0E57` |
 
 ---
 
@@ -133,3 +133,4 @@
   Desenvolvido por <strong>Gustavo Magalhães</strong> · Contato: <a href="mailto:gustavomagalhaes051@gmail.com">gustavomagalhaes051@gmail.com</a><br/>
   <sub>Feito com fé, para a glória de Deus.</sub>
 </p>
+

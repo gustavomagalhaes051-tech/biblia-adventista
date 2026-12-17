@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
@@ -33,7 +33,7 @@
       <div class="badge">100% GRATUITO · SEM ANÚNCIOS · OFFLINE</div>
       <h1>Bíblia Adventista</h1>
       <p class="sub">Quatro traduções offline (ARC, ARA, NTLH e A21), texto original em hebraico e grego, estudos proféticos, 28 crenças, Escola Sabatina, planos de leitura, ofensiva e pôr do sol.</p>
-      <a id="downloadBtn" class="btn btn-primary" href="https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/latest/download/Biblia_Adventista_v1.0.2.apk">Baixar Bíblia Adventista v1.0.2 (APK)</a>
+      <a id="downloadBtn" class="btn btn-primary" href="https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/latest/download/Biblia_Adventista_v1.0.3.apk">Baixar Bíblia Adventista v1.0.3 (APK)</a>
       <a id="shareBtn" class="btn btn-secondary" href="#">Compartilhar no WhatsApp</a>
     </div>
 
@@ -76,7 +76,7 @@
         const apk = (d.assets || []).find(a => a.name && a.name.endsWith(".apk"));
         if (apk && apk.browser_download_url) {
           document.getElementById("downloadBtn").href = apk.browser_download_url;
-          document.getElementById("downloadBtn").textContent = "Baixar Bíblia Adventista " + (d.tag_name || "v1.0.2") + " (APK)";
+          document.getElementById("downloadBtn").textContent = "Baixar Bíblia Adventista " + (d.tag_name || "v1.0.3") + " (APK)";
         }
       }).catch(() => {});
     document.getElementById("shareBtn").addEventListener("click", function(e) {
@@ -87,3 +87,4 @@
   </script>
 </body>
 </html>
+
