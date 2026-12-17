@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bíblia Adventista — Download Oficial (Android)</title>
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <style>
+    :root { --bg: #0f1e33; --card: #182b47; --gold: #f5c45e; --text: #f7f6f2; --muted: #b7c2d4; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: linear-gradient(160deg, #1d3a60, #0c1829); color: var(--text); min-height: 100vh; padding: 24px 16px 48px; }
+    .wrap { max-width: 680px; margin: 0 auto; }
+    .hero { text-align: center; padding: 32px 22px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 24px; }
+    .app-icon { width: 88px; height: 88px; border-radius: 22px; margin-bottom: 14px; box-shadow: 0 10px 28px rgba(0,0,0,0.45); }
+    .badge { display: inline-block; background: rgba(245,196,94,0.16); color: var(--gold); font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 99px; margin-bottom: 12px; }
+    h1 { font-size: 30px; margin-bottom: 10px; }
+    p.sub { color: var(--muted); font-size: 15px; line-height: 1.55; margin-bottom: 22px; }
+    .btn { display: block; width: 100%; padding: 16px 20px; border-radius: 14px; font-size: 16px; font-weight: 700; text-decoration: none; text-align: center; cursor: pointer; border: none; }
+    .btn-primary { background: var(--gold); color: #161d29; margin-bottom: 10px; }
+    .btn-secondary { background: rgba(255,255,255,0.09); color: var(--text); }
+    .screens { display: flex; gap: 12px; overflow-x: auto; padding: 18px 4px 6px; scroll-snap-type: x mandatory; }
+    .screens img { width: 155px; border-radius: 16px; flex: 0 0 auto; scroll-snap-align: center; box-shadow: 0 8px 20px rgba(0,0,0,0.35); }
+    .card { margin-top: 18px; padding: 20px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08); border-radius: 18px; }
+    .card h2 { font-size: 17px; margin-bottom: 10px; color: var(--gold); }
+    .card ul, .card ol { padding-left: 20px; color: var(--muted); font-size: 14px; line-height: 1.75; }
+    .foot { text-align: center; margin-top: 28px; font-size: 12px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <img class="app-icon" src="assets/icon.png" alt="Ícone Bíblia Adventista"><br>
+      <div class="badge">100% GRATUITO · SEM ANÚNCIOS · OFFLINE</div>
+      <h1>Bíblia Adventista</h1>
+      <p class="sub">Quatro traduções offline (ARC, ARA, NTLH e A21), texto original em hebraico e grego, estudos proféticos, 28 crenças, Escola Sabatina, planos de leitura, ofensiva e pôr do sol.</p>
+      <a id="downloadBtn" class="btn btn-primary" href="https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/latest/download/Biblia_Adventista_v1.0.0.apk">Baixar Bíblia Adventista v1.0.0 (APK)</a>
+      <a id="shareBtn" class="btn btn-secondary" href="#">Compartilhar no WhatsApp</a>
+    </div>
+
+    <div class="screens">
+      <img src="assets/screen-1-biblia.png" alt="Leitura da Bíblia e Original">
+      <img src="assets/screen-2-inicio.png" alt="Tela Início, Escola Sabatina e Pôr do Sol">
+      <img src="assets/screen-3-estudos.png" alt="Estudos Proféticos e Material Adventista">
+      <img src="assets/screen-4-perfil.png" alt="Progresso por Testamento e Conquistas">
+    </div>
+
+    <div class="card">
+      <h2>Como instalar no Android</h2>
+      <ol>
+        <li>Toque no botão <strong>Baixar Bíblia Adventista</strong> acima.</li>
+        <li>Quando terminar o download, toque no arquivo <code>.apk</code>.</li>
+        <li>Se o Android pedir permissão para instalar aplicativos do navegador, toque em <strong>Configurações</strong> e ative <strong>Permitir desta fonte</strong>.</li>
+        <li>Toque em <strong>Instalar</strong> e pronto!</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h2>Recursos incluídos</h2>
+      <ul>
+        <li>Leitura 100% offline em 4 traduções em português + Hebraico e Grego interlinear</li>
+        <li>Marca-texto compartilhado entre todas as traduções, anotações, comparação e imagens</li>
+        <li>Estudos proféticos, Fonte de Bênçãos, 28 Crenças, Escola Sabatina e Hinário</li>
+        <li>Pôr do sol de sexta-feira, lembretes, 23 conquistas e amigos</li>
+      </ul>
+    </div>
+
+    <div class="foot">Desenvolvido por Gustavo Magalhães · Feito com fé, para a glória de Deus.</div>
+  </div>
+
+  <script>
+    const repo = "gustavomagalhaes051-tech/biblia-adventista";
+    fetch("https://api.github.com/repos/" + repo + "/releases/latest")
+      .then(r => r.json())
+      .then(d => {
+        const apk = (d.assets || []).find(a => a.name && a.name.endsWith(".apk"));
+        if (apk && apk.browser_download_url) {
+          document.getElementById("downloadBtn").href = apk.browser_download_url;
+          document.getElementById("downloadBtn").textContent = "Baixar Bíblia Adventista " + (d.tag_name || "v1.0.0") + " (APK)";
+        }
+      }).catch(() => {});
+    document.getElementById("shareBtn").addEventListener("click", function(e) {
+      e.preventDefault();
+      const text = encodeURIComponent("Baixe a Bíblia Adventista (gratuita, sem anúncios e offline): " + window.location.href);
+      window.open("https://wa.me/?text=" + text, "_blank");
+    });
+  </script>
+</body>
+</html>

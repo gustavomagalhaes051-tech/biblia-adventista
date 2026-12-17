@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3C66"/>
+      <stop offset="55%" stop-color="#122540"/>
+      <stop offset="100%" stop-color="#0B1727"/>
+    </linearGradient>
+    <radialGradient id="goldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F5C45E" stop-opacity="0.42"/>
+      <stop offset="60%" stop-color="#F5C45E" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#F5C45E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sunsetArc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5C45E" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#F5C45E" stop-opacity="0.35"/>
+      <stop offset="65%" stop-color="#E58F3C" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F5C45E" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="badgeBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5C45E" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F5C45E" stop-opacity="0.08"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="360" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background -->
+    <rect x="0" y="0" width="1200" height="360" fill="url(#bgGrad)"/>
+
+    <!-- Subtle twinkling stars -->
+    <circle cx="110" cy="58" r="2.2" fill="#FFF7DE" opacity="0.5">
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="310" cy="46" r="1.8" fill="#F5C45E" opacity="0.6">
+      <animate attributeName="opacity" values="0.8;0.2;0.8" dur="4.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="520" cy="36" r="2.0" fill="#FFF7DE" opacity="0.4">
+      <animate attributeName="opacity" values="0.15;0.75;0.15" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="880" cy="52" r="2.4" fill="#F5C45E" opacity="0.5">
+      <animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1060" cy="78" r="1.9" fill="#FFF7DE" opacity="0.45">
+      <animate attributeName="opacity" values="0.7;0.15;0.7" dur="4.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1135" cy="148" r="2.2" fill="#F5C45E" opacity="0.5">
+      <animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Animated Sabbath sunset horizon curve -->
+    <path d="M 0,320 Q 600,248 1200,320" fill="none" stroke="url(#sunsetArc)" stroke-width="3">
+      <animate attributeName="opacity" values="0.45;0.9;0.45" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 0,336 Q 600,276 1200,336 L 1200,360 L 0,360 Z" fill="#F5C45E" opacity="0.06"/>
+
+    <!-- Pulsing golden glow behind app emblem -->
+    <circle cx="190" cy="176" r="135" fill="url(#goldGlow)">
+      <animate attributeName="r" values="125;146;125" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;1;0.75" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- App Icon Card -->
+    <rect x="92" y="78" width="196" height="196" rx="44" fill="#132744" stroke="#F5C45E" stroke-opacity="0.38" stroke-width="2"/>
+    <!-- Golden Cross -->
+    <rect x="184" y="108" width="12" height="44" rx="2" fill="#F5C45E"/>
+    <rect x="168" y="120" width="44" height="10" rx="2" fill="#F5C45E"/>
+    <!-- Gold Outer Cover -->
+    <path d="M128,162 C152,158 174,160 190,170 C206,160 228,158 252,162 L252,226 C228,222 206,224 190,234 C174,224 152,222 128,226 Z" fill="#D49B3B"/>
+    <!-- Left Page -->
+    <path d="M134,155 C155,152 175,155 189,165 L189,222 C175,213 155,210 134,213 Z" fill="#FFFDF7"/>
+    <!-- Right Page -->
+    <path d="M246,155 C225,152 205,155 191,165 L191,222 C205,213 225,210 246,213 Z" fill="#F3EBDF"/>
+    <!-- Page Lines -->
+    <path d="M144,171 C158,169 170,171 180,175" stroke="#D5C8B6" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M144,185 C158,183 170,185 180,189" stroke="#D5C8B6" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M144,199 C158,197 170,199 180,203" stroke="#D5C8B6" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M236,171 C222,169 210,171 200,175" stroke="#CFC2B0" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M236,185 C222,183 210,185 200,189" stroke="#CFC2B0" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M236,199 C222,197 210,199 200,203" stroke="#CFC2B0" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <!-- Gold Bookmark Ribbon -->
+    <path d="M184,217 L196,217 L196,244 L190,238 L184,244 Z" fill="#F5C45E"/>
+
+    <!-- Typography -->
+    <rect x="336" y="72" width="246" height="28" rx="14" fill="url(#badgeBg)" stroke="#F5C45E" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="459" y="90" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2" fill="#F5C45E">ANDROID · 100% GRATUITA · OFFLINE</text>
+
+    <text x="336" y="154" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#FFFDF7">Bíblia Adventista</text>
+    <text x="338" y="192" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#C9D6E8">Leitura bíblica limpa, sem anúncios, com Hebraico &amp; Grego e conteúdo adventista.</text>
+
+    <!-- Feature Pills -->
+    <rect x="336" y="224" width="222" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+    <text x="447" y="247" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F7F6F2">4 Traduções + Originais</text>
+
+    <rect x="570" y="224" width="236" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+    <text x="688" y="247" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F7F6F2">Profecias &amp; 28 Crenças</text>
+
+    <rect x="818" y="224" width="248" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+    <text x="942" y="247" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F7F6F2">Pôr do Sol &amp; Escola Sabatina</text>
+
+    <text x="338" y="294" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#F5C45E">Versão v1.0.0  ·  Atualizações automáticas  ·  Sincronização na nuvem opcional</text>
+  </g>
+</svg>
