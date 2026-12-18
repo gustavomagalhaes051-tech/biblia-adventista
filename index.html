@@ -3,88 +3,734 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bíblia Adventista — Download Oficial (Android)</title>
+  <title>Bíblia Adventista — Gratuita, Offline e Sem Anúncios</title>
+  <meta name="description" content="Bíblia Adventista para Android: 4 traduções em português 100% offline, Hebraico e Grego interlinear, estudos proféticos ilustrados, Escola Sabatina, pôr do sol, planos individuais e quiz bíblico.">
+  <meta name="theme-color" content="#13233A">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bíblia Adventista — Gratuita, Offline e Sem Anúncios">
+  <meta property="og:description" content="Leia, estude profecias com obras ilustradas, acompanhe planos individuais e o pôr do sol de sábado — 100% offline no Android.">
+  <meta property="og:url" content="https://gustavomagalhaes051-tech.github.io/biblia-adventista/">
+  <meta property="og:image" content="https://gustavomagalhaes051-tech.github.io/biblia-adventista/assets/icon.png">
   <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600;6..72,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root { --bg: #0f1e33; --card: #182b47; --gold: #f5c45e; --text: #f7f6f2; --muted: #b7c2d4; }
+    :root {
+      --cream: #F6F1E8;
+      --cream-deep: #ECE4D4;
+      --navy: #13233A;
+      --navy-2: #1D3456;
+      --gold: #C8942E;
+      --gold-soft: #F3C462;
+      --white: #FFFFFF;
+      --ink: #191C24;
+      --muted: #5B6170;
+      --line: #E3DAC8;
+      --shadow: 0 18px 46px -18px rgba(19, 35, 58, 0.16);
+      --radius: 22px;
+    }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: linear-gradient(160deg, #1d3a60, #0c1829); color: var(--text); min-height: 100vh; padding: 24px 16px 48px; }
-    .wrap { max-width: 680px; margin: 0 auto; }
-    .hero { text-align: center; padding: 32px 22px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 24px; }
-    .app-icon { width: 88px; height: 88px; border-radius: 22px; margin-bottom: 14px; box-shadow: 0 10px 28px rgba(0,0,0,0.45); }
-    .badge { display: inline-block; background: rgba(245,196,94,0.16); color: var(--gold); font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 99px; margin-bottom: 12px; }
-    h1 { font-size: 30px; margin-bottom: 10px; }
-    p.sub { color: var(--muted); font-size: 15px; line-height: 1.55; margin-bottom: 22px; }
-    .btn { display: block; width: 100%; padding: 16px 20px; border-radius: 14px; font-size: 16px; font-weight: 700; text-decoration: none; text-align: center; cursor: pointer; border: none; }
-    .btn-primary { background: var(--gold); color: #161d29; margin-bottom: 10px; }
-    .btn-secondary { background: rgba(255,255,255,0.09); color: var(--text); }
-    .screens { display: flex; gap: 12px; overflow-x: auto; padding: 18px 4px 6px; scroll-snap-type: x mandatory; }
-    .screens img { width: 155px; border-radius: 16px; flex: 0 0 auto; scroll-snap-align: center; box-shadow: 0 8px 20px rgba(0,0,0,0.35); }
-    .card { margin-top: 18px; padding: 20px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08); border-radius: 18px; }
-    .card h2 { font-size: 17px; margin-bottom: 10px; color: var(--gold); }
-    .card ul, .card ol { padding-left: 20px; color: var(--muted); font-size: 14px; line-height: 1.75; }
-    .foot { text-align: center; margin-top: 28px; font-size: 12px; color: var(--muted); }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    /* Navbar */
+    .nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(246, 241, 232, 0.86);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 17px;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+    }
+    .brand img {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      box-shadow: 0 6px 14px rgba(19, 35, 58, 0.18);
+    }
+    .ver-pill {
+      display: inline-flex;
+      align-items: center;
+      font-size: 12px;
+      font-weight: 700;
+      color: #875C10;
+      background: rgba(200, 148, 46, 0.16);
+      border: 1px solid rgba(200, 148, 46, 0.34);
+      padding: 3px 10px;
+      border-radius: 99px;
+      margin-left: 6px;
+    }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .nav-link {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+      padding: 8px 12px;
+      border-radius: 10px;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+    .nav-link:hover { background: var(--cream-deep); color: var(--navy); }
+    .btn-sm {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--navy);
+      color: #FFFDF8;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: 12px;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .btn-sm:hover { background: var(--navy-2); transform: translateY(-1px); }
+
+    /* Container */
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+    /* Hero */
+    .hero {
+      padding: 46px 0 36px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 99px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: 0.02em;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 12px rgba(19, 35, 58, 0.04);
+    }
+    .eyebrow .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #23865F;
+    }
+    h1 {
+      font-family: "Newsreader", Georgia, serif;
+      font-size: clamp(34px, 4.4vw, 52px);
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      color: var(--navy);
+      margin-bottom: 18px;
+      font-weight: 700;
+    }
+    .hero-sub {
+      font-size: 17px;
+      color: var(--muted);
+      margin-bottom: 26px;
+      max-width: 560px;
+    }
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: linear-gradient(135deg, var(--navy), var(--navy-2));
+      color: #FFFDF8;
+      font-size: 15.5px;
+      font-weight: 700;
+      padding: 15px 24px;
+      border-radius: 15px;
+      border: 1px solid rgba(243, 196, 98, 0.35);
+      box-shadow: 0 14px 30px -10px rgba(19, 35, 58, 0.42);
+      cursor: pointer;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 18px 34px -10px rgba(19, 35, 58, 0.5); }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--white);
+      color: var(--navy);
+      font-size: 14.5px;
+      font-weight: 700;
+      padding: 14px 18px;
+      border-radius: 15px;
+      border: 1px solid var(--line);
+      cursor: pointer;
+      transition: background 0.16s ease, transform 0.16s ease;
+    }
+    .btn-secondary:hover { background: var(--cream-deep); transform: translateY(-1px); }
+    .meta-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .meta-line span { display: inline-flex; align-items: center; gap: 6px; }
+
+    /* Interactive Phone Mockup */
+    .phone-stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .phone-frame {
+      width: 286px;
+      padding: 11px;
+      border-radius: 36px;
+      background: linear-gradient(155deg, #223859, #0D192B);
+      box-shadow: 0 28px 60px -18px rgba(19, 35, 58, 0.45), inset 0 0 0 1px rgba(243, 196, 98, 0.3);
+    }
+    .phone-screen {
+      border-radius: 26px;
+      overflow: hidden;
+      background: #0F1722;
+      aspect-ratio: 9 / 19.5;
+    }
+    .phone-screen img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: opacity 0.2s ease;
+    }
+    .screen-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 16px;
+    }
+    .screen-tab {
+      border: 1px solid var(--line);
+      background: var(--white);
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 7px 12px;
+      border-radius: 99px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .screen-tab.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #FFFDF8;
+    }
+
+    /* Section */
+    .section { padding: 48px 0; }
+    .sec-head {
+      max-width: 680px;
+      margin-bottom: 28px;
+    }
+    .sec-kicker {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+    .sec-head h2 {
+      font-family: "Newsreader", Georgia, serif;
+      font-size: clamp(26px, 3vw, 36px);
+      line-height: 1.15;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .sec-head p { color: var(--muted); font-size: 15.5px; }
+
+    /* Highlights Banner v1.0.4 */
+    .whats-new {
+      background: linear-gradient(145deg, var(--navy), var(--navy-2));
+      color: #F6F2EA;
+      border-radius: 26px;
+      padding: 28px;
+      border: 1px solid rgba(243, 196, 98, 0.34);
+      box-shadow: var(--shadow);
+      margin: 10px 0 22px;
+    }
+    .whats-new h3 {
+      font-family: "Newsreader", Georgia, serif;
+      font-size: 25px;
+      color: #FFFDF8;
+      margin-bottom: 14px;
+    }
+    .new-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+    .new-item {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 16px;
+      padding: 15px 16px;
+    }
+    .new-item strong {
+      display: block;
+      color: var(--gold-soft);
+      font-size: 14.5px;
+      margin-bottom: 4px;
+    }
+    .new-item span { font-size: 13.5px; color: #DFDCD2; display: block; line-height: 1.5; }
+
+    /* Bento Grid */
+    .bento {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: 0 10px 26px -18px rgba(19, 35, 58, 0.14);
+    }
+    .icon-badge {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      background: rgba(19, 35, 58, 0.06);
+      color: var(--navy);
+    }
+    .icon-badge.gold { background: rgba(200, 148, 46, 0.16); color: #8A5E11; }
+    .icon-badge.teal { background: rgba(22, 118, 108, 0.13); color: #16766C; }
+    .icon-badge.indigo { background: rgba(54, 73, 168, 0.12); color: #3649A8; }
+    .icon-badge.rose { background: rgba(181, 61, 86, 0.12); color: #A6364D; }
+    .icon-badge.sage { background: rgba(65, 115, 72, 0.14); color: #36653C; }
+    .card h3 { font-size: 17.5px; font-weight: 800; color: var(--navy); margin-bottom: 8px; }
+    .card p { font-size: 14.5px; color: var(--muted); }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+    }
+    .shot {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 10px;
+      text-align: center;
+      transition: transform 0.18s ease;
+    }
+    .shot:hover { transform: translateY(-4px); }
+    .shot img {
+      border-radius: 12px;
+      aspect-ratio: 9 / 19;
+      object-fit: cover;
+      margin-bottom: 10px;
+      border: 1px solid var(--cream-deep);
+    }
+    .shot strong { display: block; font-size: 13.5px; color: var(--navy); }
+    .shot span { font-size: 12px; color: var(--muted); }
+
+    /* Install & Verify */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 20px;
+    }
+    .steps { list-style: none; display: grid; gap: 12px; margin-top: 12px; }
+    .steps li {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: var(--cream);
+      border: 1px solid var(--line);
+      font-size: 14.5px;
+    }
+    .step-num {
+      flex: 0 0 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: var(--gold-soft);
+      font-weight: 800;
+      font-size: 13px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .meta-table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13.5px; }
+    .meta-table tr { border-bottom: 1px solid var(--line); }
+    .meta-table tr:last-child { border-bottom: none; }
+    .meta-table th { text-align: left; padding: 10px 4px; color: var(--muted); font-weight: 600; width: 34%; }
+    .meta-table td { padding: 10px 4px; color: var(--ink); font-weight: 600; word-break: break-all; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      background: var(--cream);
+      padding: 3px 6px;
+      border-radius: 6px;
+      border: 1px solid var(--line);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 30px 20px 44px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+    footer a { color: var(--navy); font-weight: 700; }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translate(-50%, 16px);
+      background: var(--navy);
+      color: #FFFDF8;
+      padding: 11px 18px;
+      border-radius: 99px;
+      font-size: 13.5px;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      box-shadow: 0 12px 26px rgba(19, 35, 58, 0.3);
+      z-index: 60;
+    }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+    @media (max-width: 920px) {
+      .hero, .two-col { grid-template-columns: 1fr; }
+      .hero { padding-top: 28px; gap: 30px; }
+      .bento { grid-template-columns: repeat(2, 1fr); }
+      .gallery { grid-template-columns: repeat(3, 1fr); }
+      .nav-link { display: none; }
+    }
+    @media (max-width: 560px) {
+      .bento, .gallery { grid-template-columns: 1fr; }
+      .btn-primary, .btn-secondary { width: 100%; }
+    }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="hero">
-      <img class="app-icon" src="assets/icon.png" alt="Ícone Bíblia Adventista"><br>
-      <div class="badge">100% GRATUITO · SEM ANÚNCIOS · OFFLINE</div>
-      <h1>Bíblia Adventista</h1>
-      <p class="sub">Quatro traduções offline (ARC, ARA, NTLH e A21), texto original em hebraico e grego, estudos proféticos, 28 crenças, Escola Sabatina, planos de leitura, ofensiva e pôr do sol.</p>
-      <a id="downloadBtn" class="btn btn-primary" href="https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/latest/download/Biblia_Adventista_v1.0.3.apk">Baixar Bíblia Adventista v1.0.3 (APK)</a>
-      <a id="shareBtn" class="btn btn-secondary" href="#">Compartilhar no WhatsApp</a>
-    </div>
 
-    <div class="screens">
-      <img src="assets/real-1-biblia.jpg" alt="Leitura da Bíblia NTLH">
-      <img src="assets/real-2-inicio.jpg" alt="Tela Início e Versículo do Dia">
-      <img src="assets/real-3-planos.jpg" alt="Planos de Leitura e Progresso">
-      <img src="assets/real-4-descubra.jpg" alt="Descubra, Profecias e Material Adventista">
-      <img src="assets/real-5-perfil.jpg" alt="Você, Ofensiva e Progresso AT/NT">
-    </div>
+  <header class="nav-wrap">
+    <nav class="nav">
+      <a class="brand" href="#">
+        <img src="assets/icon.png" alt="Ícone da Bíblia Adventista">
+        <span>Bíblia Adventista <span class="ver-pill" id="navVer">v1.0.4</span></span>
+      </a>
+      <div class="nav-actions">
+        <a class="nav-link" href="#recursos">Recursos</a>
+        <a class="nav-link" href="#telas">Telas</a>
+        <a class="nav-link" href="#instalar">Como instalar</a>
+        <a class="btn-sm" id="navDownload" href="https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/download/v1.0.4/Biblia_Adventista_v1.0.4.apk">Baixar APK</a>
+      </div>
+    </nav>
+  </header>
 
-    <div class="card">
-      <h2>Como instalar no Android</h2>
-      <ol>
-        <li>Toque no botão <strong>Baixar Bíblia Adventista</strong> acima.</li>
-        <li>Quando terminar o download, toque no arquivo <code>.apk</code>.</li>
-        <li>Se o Android pedir permissão para instalar aplicativos do navegador, toque em <strong>Configurações</strong> e ative <strong>Permitir desta fonte</strong>.</li>
-        <li>Toque em <strong>Instalar</strong> e pronto!</li>
-      </ol>
-    </div>
+  <main class="container">
+    <section class="hero">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> 100% Gratuita · Offline · Sem Anúncios</div>
+        <h1>A Palavra de Deus no seu bolso, com estudo adventista completo.</h1>
+        <p class="hero-sub">
+          Leia quatro traduções em português sem internet, explore Hebraico e Grego palavra por palavra, acompanhe o pôr do sol de sábado, planos individuais e estudos proféticos ilustrados.
+        </p>
 
-    <div class="card">
-      <h2>Recursos incluídos</h2>
-      <ul>
-        <li>Leitura 100% offline em 4 traduções em português + Hebraico e Grego interlinear</li>
-        <li>Marca-texto compartilhado entre todas as traduções, anotações, comparação e imagens</li>
-        <li>Estudos proféticos, Fonte de Bênçãos, 28 Crenças, Escola Sabatina e Hinário</li>
-        <li>Pôr do sol de sexta-feira, lembretes, 23 conquistas e amigos</li>
-      </ul>
-    </div>
+        <div class="cta-group">
+          <a id="downloadBtn" class="btn-primary" href="https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/download/v1.0.4/Biblia_Adventista_v1.0.4.apk">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 19h16"/></svg>
+            <span id="downloadLabel">Baixar APK Oficial · v1.0.4 (29,9 MB)</span>
+          </a>
+          <button id="shareBtn" type="button" class="btn-secondary">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5 15.4 17.5M15.4 6.5 8.6 10.5"/></svg>
+            Compartilhar no WhatsApp
+          </button>
+          <button id="copyBtn" type="button" class="btn-secondary">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            Copiar link
+          </button>
+        </div>
 
-    <div class="foot">Desenvolvido por Gustavo Magalhães · Feito com fé, para a glória de Deus.</div>
-  </div>
+        <div class="meta-line">
+          <span>✓ Android 7.0 ou superior</span>
+          <span>✓ Atualiza sem perder marcações</span>
+          <span>✓ Backup gratuito na nuvem</span>
+        </div>
+      </div>
+
+      <div class="phone-stage">
+        <div class="phone-frame">
+          <div class="phone-screen">
+            <img id="heroPreview" src="assets/real-1-biblia.jpg" alt="Prévia da Bíblia Adventista">
+          </div>
+        </div>
+        <div class="screen-tabs" id="screenTabs">
+          <button class="screen-tab active" data-img="assets/real-1-biblia.jpg" data-alt="Tela da Bíblia com NTLH e destaques">Bíblia</button>
+          <button class="screen-tab" data-img="assets/real-2-inicio.jpg" data-alt="Início com Pôr do sol e Escola Sabatina">Início</button>
+          <button class="screen-tab" data-img="assets/real-3-planos.jpg" data-alt="Planos de leitura individuais">Planos</button>
+          <button class="screen-tab" data-img="assets/real-4-descubra.jpg" data-alt="Descubra, profecias e Material Adventista">Descubra</button>
+          <button class="screen-tab" data-img="assets/real-5-perfil.jpg" data-alt="Você, ofensiva, estudo e amigos">Você</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="whats-new">
+      <h3>Novidades da versão 1.0.4</h3>
+      <div class="new-grid">
+        <div class="new-item">
+          <strong>A mulher e o dragão + 24 artes</strong>
+          <span>Novo estudo principal sobre Apocalipse 12:17 e 19:10 (Espírito de Profecia), com artes conceituais nos 24 estudos principais.</span>
+        </div>
+        <div class="new-item">
+          <strong>Versículos dentro do tópico</strong>
+          <span>Toque na referência durante o estudo para rolar suavemente até o versículo destacado, ler o capítulo no local e voltar ao trecho sem perder a leitura.</span>
+        </div>
+        <div class="new-item">
+          <strong>Planos de leitura individuais</strong>
+          <span>Releia a Bíblia em qualquer plano com marcações próprias, além da opção de marcar ou desmarcar toda a Bíblia no Progresso.</span>
+        </div>
+        <div class="new-item">
+          <strong>Quiz por temas e novo Você Sabe?</strong>
+          <span>Mais de 90 perguntas divididas por temas e dificuldades, 40 curiosidades filtráveis, novos ícones personalizados e tela Amigos renovada.</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="recursos" class="section">
+      <div class="sec-head">
+        <div class="sec-kicker">Tudo em um só lugar</div>
+        <h2>Feito para devocional diário e estudo profundo</h2>
+        <p>Construído de forma nativa para abrir instantaneamente, respeitar seu tema visual claro ou escuro e guardar suas anotações em segurança.</p>
+      </div>
+
+      <div class="bento">
+        <article class="card">
+          <div class="icon-badge gold">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M2 6s3-2 10-2 10 2 10 2v13s-3-2-10-2-10 2-10 2V6Z"/><path d="M12 4v13"/></svg>
+          </div>
+          <h3>4 Traduções + Originais</h3>
+          <p>ARC, ARA, NTLH e A21 completas offline. Toque em qualquer palavra para consultar o Hebraico ou Grego interlinear com números Strong e comparações.</p>
+        </article>
+
+        <article class="card">
+          <div class="icon-badge indigo">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 3l1.9 5.5L19.5 10l-5.6 1.5L12 17l-1.9-5.5L4.5 10l5.6-1.5L12 3Z"/><path d="M5 19h14"/></svg>
+          </div>
+          <h3>Estudos Proféticos Ilustrados</h3>
+          <p>Daniel 2, 7, 8 e 9 (gráfico das 2.300 tardes e manhãs), A mulher e o dragão, Sete Igrejas, Selos, Trombetas, 28 Crenças e Os Dez Mandamentos.</p>
+        </article>
+
+        <article class="card">
+          <div class="icon-badge teal">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M8 2v4M16 2v4M3 10h18M9 15l2 2 4-4"/></svg>
+          </div>
+          <h3>Planos Individuais e Progresso</h3>
+          <p>Cada plano acompanha sua leitura de forma independente — ideal para quem já leu toda a Bíblia e quer iniciar uma nova leitura guiada.</p>
+        </article>
+
+        <article class="card">
+          <div class="icon-badge rose">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M3 17h18M12 3v2M5.6 5.6l1.4 1.4M18.4 5.6l-1.4 1.4"/></svg>
+          </div>
+          <h3>Escola Sabatina e Pôr do Sol</h3>
+          <p>Horário exato da chegada e despedida do sábado conforme sua localização, atalho direto para a Lição da Escola Sabatina, Hinário e Ellen G. White.</p>
+        </article>
+
+        <article class="card">
+          <div class="icon-badge sage">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9.5 14.5 3 21M14 4l6 6-8.5 8.5-6-6L14 4Z"/><circle cx="17" cy="7" r="1"/></svg>
+          </div>
+          <h3>Quiz Bíblico e Você Sabe?</h3>
+          <p>Desafios organizados por temas bíblicos e dificuldades (Fácil, Médio, Difícil ou Misto) e 40 descobertas históricas com leitura no contexto.</p>
+        </article>
+
+        <article class="card">
+          <div class="icon-badge">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Amigos, Conquistas e Nuvem</h3>
+          <p>Adicione amigos pelo código pessoal, acompanhe ofensivas e medalhas e sincronize marcações e anotações gratuitamente com Google ou E-mail.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="telas" class="section">
+      <div class="sec-head">
+        <div class="sec-kicker">Por dentro do aplicativo</div>
+        <h2>Visual leve, leitura nítida para todas as idades</h2>
+        <p>Telas reais do aplicativo rodando em Android.</p>
+      </div>
+
+      <div class="gallery">
+        <div class="shot">
+          <img src="assets/real-1-biblia.jpg" alt="Bíblia">
+          <strong>Bíblia</strong>
+          <span>4 traduções e marcações</span>
+        </div>
+        <div class="shot">
+          <img src="assets/real-2-inicio.jpg" alt="Início">
+          <strong>Início</strong>
+          <span>Versículo, pôr do sol e lição</span>
+        </div>
+        <div class="shot">
+          <img src="assets/real-3-planos.jpg" alt="Planos">
+          <strong>Planos</strong>
+          <span>Acompanhamento diário</span>
+        </div>
+        <div class="shot">
+          <img src="assets/real-4-descubra.jpg" alt="Descubra">
+          <strong>Descubra</strong>
+          <span>Profecias e tópicos</span>
+        </div>
+        <div class="shot">
+          <img src="assets/real-5-perfil.jpg" alt="Você">
+          <strong>Você</strong>
+          <span>Estudo, conquistas e amigos</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="instalar" class="section">
+      <div class="two-col">
+        <div class="card">
+          <div class="sec-kicker">Passo a passo</div>
+          <h3>Como instalar no Android</h3>
+          <ol class="steps">
+            <li><span class="step-num">1</span><div>Toque em <strong>Baixar APK Oficial</strong> no topo desta página e aguarde o download concluir.</div></li>
+            <li><span class="step-num">2</span><div>Abra o arquivo <code>Biblia_Adventista_v1.0.4.apk</code> nas notificações ou na pasta Downloads.</div></li>
+            <li><span class="step-num">3</span><div>Se o Android pedir autorização para o navegador ou WhatsApp, toque em <strong>Configurações</strong> e ative <strong>Permitir desta fonte</strong>.</div></li>
+            <li><span class="step-num">4</span><div>Toque em <strong>Instalar</strong>. Se você já usava uma versão anterior, basta instalar por cima para manter todas as suas anotações e marcações.</div></li>
+          </ol>
+        </div>
+
+        <div class="card">
+          <div class="sec-kicker">Verificação e segurança</div>
+          <h3>Integridade do pacote oficial</h3>
+          <p style="margin-top:6px;">Assinado com o certificado oficial do projeto, garantindo atualizações seguras sem perda de dados.</p>
+          <table class="meta-table">
+            <tr><th>Versão</th><td><code>1.0.4</code> (<code>versionCode 7099155</code>)</td></tr>
+            <tr><th>Arquivo</th><td><code>Biblia_Adventista_v1.0.4.apk</code></td></tr>
+            <tr><th>Tamanho</th><td>29,9 MB (31.336.147 bytes)</td></tr>
+            <tr><th>Android</th><td>7.0 (API 24) ou superior</td></tr>
+            <tr><th>SHA-256</th><td><code>218E20634D164CC3A233F1215C4A2B83F9EDA059F4366CA21B55BE324E728764</code></td></tr>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Desenvolvido por <strong>Gustavo Magalhães</strong> · Contato: <a href="mailto:gustavomagalhaes051@gmail.com">gustavomagalhaes051@gmail.com</a><br>
+    Feito com fé, para a glória de Deus.
+  </footer>
+
+  <div id="toast" class="toast">Link copiado!</div>
 
   <script>
-    const repo = "gustavomagalhaes051-tech/biblia-adventista";
-    fetch("https://api.github.com/repos/" + repo + "/releases/latest")
+    const siteUrl = "https://gustavomagalhaes051-tech.github.io/biblia-adventista/";
+    const previewImg = document.getElementById("heroPreview");
+    document.querySelectorAll(".screen-tab").forEach(tab => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".screen-tab").forEach(t => t.classList.remove("active"));
+        tab.classList.add("active");
+        previewImg.style.opacity = "0.55";
+        setTimeout(() => {
+          previewImg.src = tab.dataset.img;
+          previewImg.alt = tab.dataset.alt;
+          previewImg.style.opacity = "1";
+        }, 120);
+      });
+    });
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      setTimeout(() => t.classList.remove("show"), 2200);
+    }
+
+    document.getElementById("shareBtn").addEventListener("click", async () => {
+      const shareText = "📖 Bíblia Adventista — 100% gratuita, offline e sem anúncios.\n4 traduções, planos individuais, Escola Sabatina, pôr do sol e estudos ilustrados.\n\nBaixe no site oficial:\n" + siteUrl;
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: "Bíblia Adventista", text: shareText, url: siteUrl });
+          return;
+        } catch (e) {}
+      }
+      window.open("https://wa.me/?text=" + encodeURIComponent(shareText), "_blank");
+    });
+
+    document.getElementById("copyBtn").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(siteUrl);
+        showToast("Link do site copiado!");
+      } catch (e) {
+        showToast(siteUrl);
+      }
+    });
+
+    fetch("https://api.github.com/repos/gustavomagalhaes051-tech/biblia-adventista/releases/latest")
       .then(r => r.json())
       .then(d => {
         const apk = (d.assets || []).find(a => a.name && a.name.endsWith(".apk"));
         if (apk && apk.browser_download_url) {
           document.getElementById("downloadBtn").href = apk.browser_download_url;
-          document.getElementById("downloadBtn").textContent = "Baixar Bíblia Adventista " + (d.tag_name || "v1.0.3") + " (APK)";
+          document.getElementById("navDownload").href = apk.browser_download_url;
+          if (d.tag_name) {
+            document.getElementById("navVer").textContent = d.tag_name;
+            const mb = apk.size ? (" (" + (apk.size / (1024 * 1024)).toFixed(1).replace(".", ",") + " MB)") : "";
+            document.getElementById("downloadLabel").textContent = "Baixar APK Oficial · " + d.tag_name + mb;
+          }
         }
       }).catch(() => {});
-    document.getElementById("shareBtn").addEventListener("click", function(e) {
-      e.preventDefault();
-      const text = encodeURIComponent("Baixe a Bíblia Adventista (gratuita, sem anúncios e offline): " + window.location.href);
-      window.open("https://wa.me/?text=" + text, "_blank");
-    });
   </script>
 </body>
 </html>
-

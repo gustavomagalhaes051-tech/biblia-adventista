@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/latest">
-    <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.3-1D3A60?style=for-the-badge&logo=android&logoColor=F5C45E" alt="Versão v1.0.3"/>
+    <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.4-1D3A60?style=for-the-badge&logo=android&logoColor=F5C45E" alt="Versão v1.0.4"/>
   </a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-2E7D32?style=for-the-badge" alt="Android 7.0+"/>
   <img src="https://img.shields.io/badge/100%25_Offline-Sem_An%C3%BAncios-D49B3B?style=for-the-badge" alt="100% Offline e Sem Anúncios"/>
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/latest/download/Biblia_Adventista_v1.0.3.apk"><strong>⬇️ Baixar APK Oficial (v1.0.3)</strong></a>
+  <a href="https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/latest/download/Biblia_Adventista_v1.0.4.apk"><strong>⬇️ Baixar APK Oficial (v1.0.4)</strong></a>
   &nbsp;·&nbsp;
   <a href="https://gustavomagalhaes051-tech.github.io/biblia-adventista/"><strong>🌐 Site Oficial de Download</strong></a>
   &nbsp;·&nbsp;
@@ -40,7 +40,7 @@
         <li>📖 <strong>4 traduções em português 100% offline:</strong> <code>ARC</code>, <code>ARA</code>, <code>NTLH</code> e <code>A21</code></li>
         <li>🕎 <strong>Hebraico e Grego Interlinear:</strong> todos os 66 livros com pronúncia, Strong e significado palavra por palavra</li>
         <li>🟡 <strong>Marcações compartilhadas:</strong> destaque um versículo em qualquer tradução e ele aparece marcado em todas as outras</li>
-        <li>🔭 <strong>13+ Estudos Proféticos:</strong> Daniel 8 e 9 (gráfico das 2.300 tardes e manhãs), 70 semanas, Apocalipse e Dez Mandamentos</li>
+        <li>🔭 <strong>16 Estudos Proféticos Ilustrados:</strong> <em>A mulher e o dragão</em> (Ap 12 e 19:10), 2.300 tardes e manhãs, 70 semanas, Visões de Daniel, Apocalipse e Dez Mandamentos</li>
         <li>⛪ <strong>Material Adventista completo:</strong> 28 Crenças, Lição da Escola Sabatina, Ellen G. White, Hinário e mapa de igrejas</li>
         <li>🌅 <strong>Pôr do Sol de Sexta-feira:</strong> contador automático para a chegada e o encerramento do sábado</li>
         <li>🎧 <strong>Áudio com tela apagada:</strong> acompanhamento versículo por versículo com vozes offline e vozes naturais pela internet</li>
@@ -93,13 +93,13 @@
 
 ### ⛪ Conteúdo Adventista Integrado
 - **Lição da Escola Sabatina:** atalho direto na tela inicial para o portal oficial onde você escolhe **Adultos**, **Jovens** ou **Adolescentes**.
-- **Estudos Proféticos:** gráficos visuais e linhas do tempo clicáveis (*2.300 tardes e manhãs*, *70 semanas*, *Visões de Daniel*, *Sete Igrejas*, *Selos*, *Trombetas*, *Grande Conflito*, *Santuário* e *Dez Mandamentos*).
+- **Estudos Proféticos:** gráficos visuais e leitura de versículos dentro do próprio tópico (*A mulher e o dragão*, *2.300 tardes e manhãs*, *70 semanas*, *Visões de Daniel*, *Sete Igrejas*, *Selos*, *Trombetas*, *Grande Conflito*, *Santuário* e *Dez Mandamentos*), com obras conceituais nos 24 estudos principais.
 - **Fonte de Bênçãos & Livro por Livro:** 51 temas bíblicos, guia dos 66 livros e 73 acontecimentos em ordem cronológica.
 - **28 Crenças Fundamentais, Ellen G. White, Hinário e Igrejas no Mapa.**
 
 ### 🏆 Progresso, Conquistas e Conta na Nuvem
-- **Progresso do Estudo:** marque capítulos lidos manualmente e acompanhe em tempo real a porcentagem da **Bíblia inteira**, **Antigo Testamento** e **Novo Testamento**.
-- **Ofensiva & 23 Medalhas:** acompanhe seus dias consecutivos de leitura, calendário de atividades e conquistas permanentes.
+- **Planos Individuais e Progresso:** cada plano possui marcações independentes, além da opção de marcar ou desmarcar toda a Bíblia no progresso e acompanhar **Antigo Testamento** e **Novo Testamento**.
+- **Estudo Interativo:** Quiz Bíblico por temas e dificuldades (90+ perguntas), *Você sabe?* (40 curiosidades filtráveis), 23 medalhas e ofensiva.
 - **Amigos & Backup Opcional:** faça login com Google ou E-mail para salvar suas anotações, marcações, conquistas e capítulos na nuvem — e adicione amigos pelo código.
 
 ---
@@ -107,7 +107,7 @@
 ## 📲 Como Instalar no Android
 
 1. Baixe o arquivo oficial clicando no link abaixo (ou envie no WhatsApp para seus amigos):
-   👉 **[Baixar Biblia_Adventista_v1.0.3.apk](https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/latest/download/Biblia_Adventista_v1.0.3.apk)**
+   👉 **[Baixar Biblia_Adventista_v1.0.4.apk](https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/latest/download/Biblia_Adventista_v1.0.4.apk)**
 2. Ao terminar o download, toque no arquivo `.apk`.
 3. Se o Android pedir permissão para instalar aplicativos do navegador/WhatsApp, toque em **Configurações** e ative **Permitir desta fonte**.
 4. Toque em **Instalar** e pronto!
@@ -118,14 +118,14 @@
 
 ---
 
-## 🔒 Verificação de Integridade (`v1.0.3`)
+## 🔒 Verificação de Integridade (`v1.0.4`)
 
 | Item | Valor |
 |---|---|
-| **Versão** | `1.0.3` (`versionCode 7099154`) |
-| **Arquivo** | `Biblia_Adventista_v1.0.3.apk` |
-| **Tamanho** | `29.773.146` bytes (~28,4 MB) |
-| **SHA-256** | `38E2727BAB649CB8F398AA0BF6EC962A5D26322555562EE48E7E43266CFE0E57` |
+| **Versão** | `1.0.4` (`versionCode 7099155`) |
+| **Arquivo** | `Biblia_Adventista_v1.0.4.apk` |
+| **Tamanho** | `31.336.147` bytes (~29,9 MB) |
+| **SHA-256** | `218E20634D164CC3A233F1215C4A2B83F9EDA059F4366CA21B55BE324E728764` |
 
 ---
 
