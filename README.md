@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/latest">
-    <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.7-1D3A60?style=for-the-badge&logo=android&logoColor=F5C45E" alt="Versão v1.0.7"/>
+    <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.0.8-1D3A60?style=for-the-badge&logo=android&logoColor=F5C45E" alt="Versão v1.0.8"/>
   </a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-2E7D32?style=for-the-badge" alt="Android 7.0+"/>
   <img src="https://img.shields.io/badge/100%25_Offline-Sem_An%C3%BAncios-D49B3B?style=for-the-badge" alt="100% Offline e Sem Anúncios"/>
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/download/v1.0.7/Biblia_Adventista_v1.0.7.apk"><strong>⬇️ Baixar APK Oficial (v1.0.7)</strong></a>
+  <a href="https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/download/v1.0.8/Biblia_Adventista_v1.0.8.apk"><strong>⬇️ Baixar APK Oficial (v1.0.8)</strong></a>
   &nbsp;·&nbsp;
   <a href="https://gustavomagalhaes051-tech.github.io/biblia-adventista/"><strong>🌐 Site Oficial de Download</strong></a>
   &nbsp;·&nbsp;
@@ -82,11 +82,10 @@
 
 ---
 
-## Novidades da versão 1.0.7
+## Novidades da versão 1.0.8
 
-- **Entrada com Google.** Quando o Google confirma uma conta já cadastrada, o app entra direto. No primeiro acesso, abre a conclusão do cadastro.
-- **Confirmação da nova senha.** Digite a senha duas vezes ao criar a conta. As ações para criar conta e redefinir senha ficam separadas na tela de entrada.
-- **Cabeçalho do Quiz bíblico.** Título, total de perguntas e indicadores de desempenho têm espaços separados.
+- **Entrada por e-mail direta.** Escolha a conta do aparelho ou digite o e-mail e vá direto para a senha que você já usa.
+- **Google sem escolher duas vezes.** Ao tocar em Continuar com o Google, o e-mail é escolhido uma única vez. Se o Google não autorizar, o app abre a senha desse mesmo e-mail.
 
 ## 🚀 Principais Recursos
 
@@ -113,7 +112,7 @@
 ## 📲 Como Instalar no Android
 
 1. Baixe o arquivo oficial clicando no link abaixo (ou envie no WhatsApp para seus amigos):
-   👉 **[Baixar Biblia_Adventista_v1.0.7.apk](https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/download/v1.0.7/Biblia_Adventista_v1.0.7.apk)**
+   👉 **[Baixar Biblia_Adventista_v1.0.8.apk](https://github.com/gustavomagalhaes051-tech/biblia-adventista/releases/download/v1.0.8/Biblia_Adventista_v1.0.8.apk)**
 2. Ao terminar o download, toque no arquivo `.apk`.
 3. Se o Android pedir permissão para instalar aplicativos do navegador/WhatsApp, toque em **Configurações** e ative **Permitir desta fonte**.
 4. Toque em **Instalar** e pronto!
@@ -124,14 +123,14 @@
 
 ---
 
-## 🔒 Verificação de Integridade (`v1.0.7`)
+## 🔒 Verificação de Integridade (`v1.0.8`)
 
 | Item | Valor |
 |---|---|
-| **Versão** | `1.0.7` (`versionCode 7099158`) |
-| **Arquivo** | `Biblia_Adventista_v1.0.7.apk` |
-| **Tamanho** | `31.332.287` bytes (~29,9 MiB) |
-| **SHA-256** | `0738888130EA37B87EE126B85EB9579678B9C15FAB1E2871968018D31BF30CFC` |
+| **Versão** | `1.0.8` (`versionCode 7099159`) |
+| **Arquivo** | `Biblia_Adventista_v1.0.8.apk` |
+| **Tamanho** | `31.331.931` bytes (~29,9 MiB) |
+| **SHA-256** | `087D37AEAA6710BBF447C5C33EBA7410E2B43B29647ED94EAEED0F24652E3878` |
 
 ---
 
